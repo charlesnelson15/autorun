@@ -1,0 +1,9 @@
+{
+  "name": "charlies-autorun-cruise-control",
+  "version": "0.1.0",
+  "title": "Charlie's AutoRun and Cruise Control",
+  "author": "charlie",
+  "factorio_version": "2.0",
+  "dependencies": ["base >= 2.0.0"],
+  "description": "Toggle cruise control for any vehicle (works with boats)."
+}
